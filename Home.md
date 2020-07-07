@@ -2,9 +2,9 @@
 
 ![image](https://postfiles.pstatic.net/MjAyMDA3MDhfMTc0/MDAxNTk0MTYwMDg5NTMx.5owxrIZhqwo7F418VBOpzbAQ9Ukj_S-jMBZZyLcgFjwg.4a9E0m7-63ekxeNrH_yWQf4Xa9qzGAnGVEeb4hFDJSIg.GIF.ansohxxn/GIF.gif?type=w966)
 
-![image]()
+![image](https://postfiles.pstatic.net/MjAyMDA3MDhfMjUg/MDAxNTk0MTYwMjE5Mzc4.Y2GAadrYDqUqqTEoeazHNHFQUmq0UbuOnWZnNrdvRc8g.GdQEYJd1Akv5eDQb45WkfZYHTTHMqXOTwFPo-hKT1XEg.GIF.ansohxxn/slice.gif?type=w966)
 
-![image]()
+![image](https://postfiles.pstatic.net/MjAyMDA3MDhfNTEg/MDAxNTk0MTYwMjIwMzM4.OlB1vTroz5BQwNJuGNZJtgSaUiBOiBHUqHdHCNVdquEg.4yWY2KW1HI5ShT6Si34U8vWQ9-KCgYhBPcuLUhilbZIg.GIF.ansohxxn/GIF.gif?type=w966)
 
 ![image]()
 
