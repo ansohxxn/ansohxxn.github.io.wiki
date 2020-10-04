@@ -1,0 +1,1 @@
+![image](https://postfiles.pstatic.net/MjAyMDEwMDRfNzcg/MDAxNjAxODAyNjQzNjU3.Q4bXQAMb6USQOgoUKHz0NRba4JC3XtNfMGDZCRaW0sAg.W1oPw7Y8ysWnOKEYhYU6JOMk3YDfhfQFwdXfxqjASWkg.GIF.sohyune_an/GIF_2020-10-04_%EC%98%A4%ED%9B%84_6-07-35.gif?type=w773)
