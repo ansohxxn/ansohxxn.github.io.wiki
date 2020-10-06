@@ -3,3 +3,5 @@
 ![image](https://postfiles.pstatic.net/MjAyMDEwMDRfODAg/MDAxNjAxODEyMzM3OTU5.qkirkALB_c43AJcbN7PoHNSiAH8jPRSJhSmIABupYgMg.jMDFVJ0k0dst9OPwMQbhx-k3R1c1kKbOQDhcP45QaHgg.GIF.sohyune_an/GIF_2020-10-04_%EC%98%A4%ED%9B%84_8-05-01.gif?type=w773)
 
 ![image](https://postfiles.pstatic.net/MjAyMDEwMDVfMTAw/MDAxNjAxODgzODI2NzA2.t_uywl7ixnVxcOddmoz-BXSNvT-yWFnCzz2G1fgIO-wg.sZlFnKc0qQ-mMkCcLfMb7Nxw4yAer5UsYN5zvmJ19_Ig.GIF.sohyune_an/GIF_2020-10-05_%EC%98%A4%ED%9B%84_4-42-31.gif?type=w773)
+
+![image](https://postfiles.pstatic.net/MjAyMDEwMDZfNTgg/MDAxNjAxOTk1MTc1OTM1.I6nG04r_NSPhk-m-Fh8kRlaKwvaufOyNbW4xVTtRRbkg.wmPsTa6spabetsRSOBuydiTF3rs1NVN2nuIoKsM-RIog.GIF.sohyune_an/GIF_2020-10-06_%EC%98%A4%ED%9B%84_10-35-25.gif?type=w773)
