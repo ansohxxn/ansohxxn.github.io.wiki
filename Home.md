@@ -1,4 +1,4 @@
-![image](https://media.giphy.com/media/fb4haewhv8ttpwpfMw/giphy.gif)
+
 
 ![image](https://postfiles.pstatic.net/MjAyMTAxMTJfMjkx/MDAxNjEwMzc3NDM5MjIy.WxiXO9Ba0FtKD7UPjCIhTsIy_LOc6r_iG-nAe80wgIYg.GuKdYAdvxf3EJuJrVG7okXr_t_9yI2f2563B_6oSzF8g.GIF.sohyune_an/cur2.gif?type=w773)
 
